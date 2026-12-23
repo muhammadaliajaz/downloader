@@ -437,7 +437,7 @@ def ads_txt():
             with open(ads_file, 'r', encoding='utf-8') as f:
                 content = f.read()
         else:
-            content = "google.com, pub-8761031737616570, DIRECT, f08c47fec0942fa0\n"
+            content = "google.com, pub-5993948340270202, DIRECT, f08c47fec0942fa0\n"
     res = Response(content, mimetype='text/plain')
     res.headers['Cache-Control'] = 'public, max-age=86400'
     return res

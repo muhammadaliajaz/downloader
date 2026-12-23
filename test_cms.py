@@ -44,7 +44,7 @@ class TestSecureAdminAndCMS(unittest.TestCase):
 
         # Verify ads.txt contains publisher ID
         ads_res = self.client.get('/ads.txt')
-        self.assertIn('pub-8761031737616570', ads_res.data.decode('utf-8'))
+        self.assertIn('pub-5993948340270202', ads_res.data.decode('utf-8'))
 
     def test_02_html_sanitization(self):
         """Verify rich-text sanitizer strips malicious XSS payload while preserving safe tags."""
